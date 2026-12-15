@@ -29,5 +29,5 @@ The objective was to develop an initial product backlog sufficiently structured 
 
 
 _For More Information_
-    • Read #34 https://github.com/amandagreystone/portfolio/issues/34
+    • Read https://github.com/amandagreystone/portfolio/issues/34
 
